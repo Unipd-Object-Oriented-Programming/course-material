@@ -1,9 +1,8 @@
-*.aux
-*.log
-*.nav
-*.out
+# Built PDFs: published by GitHub Pages and attached to the releases
 *.pdf
-*.snm
-*.gz
-*.toc
-*.vrb
+
+# Godot cache
+.godot/
+
+# Exported games
+build/

@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://interactables/interactable.tscn" id="1"]
+[ext_resource type="Script" path="res://interactables/bay/bay.gd" id="2"]
+[ext_resource type="Texture2D" path="res://interactables/bay/bay.png" id="3"]
+
+[node name="Bay" instance=ExtResource("1")]
+script = ExtResource("2")
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("3")
+
+[node name="Label" type="Label" parent="." index="1"]
+unique_name_in_owner = true
+offset_left = -8.0
+offset_top = -7.0
+offset_right = 8.0
+offset_bottom = 7.0
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,2 @@
+start (16.0, 32.0), target (64.0, 32.0)
+battery 70, same 70

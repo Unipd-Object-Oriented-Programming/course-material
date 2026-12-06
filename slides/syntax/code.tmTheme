@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Restrained colour theme: syntax is almost greyscale, because colour is
+  reserved for roles (state, machine, actor) and highlights.
+  Role colours must match those defined in theme.typ.
+-->
+<plist version="1.0">
+<dict>
+  <key>name</key><string>OOP Lab</string>
+  <key>settings</key>
+  <array>
+    <dict><key>settings</key><dict>
+      <key>foreground</key><string>#1F2328</string>
+    </dict></dict>
+    <dict><key>scope</key><string>comment</string><key>settings</key><dict>
+      <key>foreground</key><string>#6E7781</string><key>fontStyle</key><string>italic</string>
+    </dict></dict>
+    <dict><key>scope</key><string>string, constant.numeric</string><key>settings</key><dict>
+      <key>foreground</key><string>#7A4E00</string>
+    </dict></dict>
+    <dict><key>scope</key><string>constant.language</string><key>settings</key><dict>
+      <key>foreground</key><string>#7A4E00</string>
+    </dict></dict>
+    <dict><key>scope</key><string>keyword</string><key>settings</key><dict>
+      <key>foreground</key><string>#1F2328</string><key>fontStyle</key><string>bold</string>
+    </dict></dict>
+    <dict><key>scope</key><string>storage.modifier.annotation</string><key>settings</key><dict>
+      <key>foreground</key><string>#57606A</string>
+    </dict></dict>
+    <dict><key>scope</key><string>entity.name.function</string><key>settings</key><dict>
+      <key>foreground</key><string>#1F2328</string><key>fontStyle</key><string>bold</string>
+    </dict></dict>
+    <dict><key>scope</key><string>entity.name.role.state</string><key>settings</key><dict>
+      <key>foreground</key><string>#0A62A8</string><key>fontStyle</key><string>bold</string>
+    </dict></dict>
+    <dict><key>scope</key><string>entity.name.role.machine</string><key>settings</key><dict>
+      <key>foreground</key><string>#8E3B78</string><key>fontStyle</key><string>bold</string>
+    </dict></dict>
+    <dict><key>scope</key><string>entity.name.role.actor</string><key>settings</key><dict>
+      <key>foreground</key><string>#007A5E</string><key>fontStyle</key><string>bold</string>
+    </dict></dict>
+  </array>
+</dict>
+</plist>

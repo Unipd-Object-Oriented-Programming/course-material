@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ParcelType" format=3]
+
+[ext_resource type="Script" path="res://parcels/parcel_type.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "standard"
+color = Color(0.76, 0.6, 0.42, 1)
+speed_factor = 1.0
+drain_factor = 1.0
+reward = 10

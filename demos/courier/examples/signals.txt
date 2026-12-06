@@ -1,0 +1,6 @@
+drain 4
+  charge changed: 6 of 10
+drain 8
+  charge changed: 0 of 10
+  depleted
+done

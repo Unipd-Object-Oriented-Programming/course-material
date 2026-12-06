@@ -1,0 +1,4 @@
+dynamic binding: standard parcel for bay A
+type checks:     standard parcel for bay A
+dynamic binding: standard parcel for bay B, express within 20 seconds
+type checks:     standard parcel for bay B, express within 20 seconds

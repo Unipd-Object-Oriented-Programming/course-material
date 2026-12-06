@@ -1,0 +1,46 @@
+[gd_resource type="Theme" format=3]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.118, 0.125, 0.157, 0.92)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.349, 0.376, 0.431, 1)
+content_margin_left = 10.0
+content_margin_top = 6.0
+content_margin_right = 10.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
+bg_color = Color(0.227, 0.247, 0.294, 1)
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_focus"]
+bg_color = Color(0.91, 0.722, 0.227, 1)
+content_margin_left = 8.0
+content_margin_top = 2.0
+content_margin_right = 8.0
+content_margin_bottom = 2.0
+
+[resource]
+default_font_size = 8
+Button/colors/font_color = Color(0.949, 0.953, 0.961, 1)
+Button/colors/font_focus_color = Color(0.118, 0.125, 0.157, 1)
+Button/colors/font_hover_color = Color(0.118, 0.125, 0.157, 1)
+Button/colors/font_pressed_color = Color(0.118, 0.125, 0.157, 1)
+Button/colors/font_hover_pressed_color = Color(0.118, 0.125, 0.157, 1)
+Button/styles/focus = SubResource("StyleBoxFlat_button_focus")
+Button/styles/hover = SubResource("StyleBoxFlat_button_focus")
+Button/styles/hover_pressed = SubResource("StyleBoxFlat_button_focus")
+Button/styles/normal = SubResource("StyleBoxFlat_button")
+Button/styles/pressed = SubResource("StyleBoxFlat_button_focus")
+Label/colors/font_outline_color = Color(0.118, 0.125, 0.157, 1)
+Label/constants/outline_size = 2
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_panel")
+TitleLabel/base_type = &"Label"
+TitleLabel/font_sizes/font_size = 24
+TitleLabel/colors/font_color = Color(0.91, 0.722, 0.227, 1)

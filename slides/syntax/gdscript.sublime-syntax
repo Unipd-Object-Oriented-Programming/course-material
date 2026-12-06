@@ -1,0 +1,43 @@
+%YAML 1.2
+---
+# Minimal GDScript syntax for highlighting code in the slides.
+# Project classes get a scope per role (state, machine, actor), so code uses
+# the same colours as the diagrams.
+name: GDScript
+file_extensions: [gd]
+scope: source.gdscript
+
+contexts:
+  main:
+    - match: '##.*$'
+      scope: comment.line.documentation.gdscript
+    - match: '#.*$'
+      scope: comment.line.gdscript
+    - match: '&?"'
+      push: string
+    - match: '@[A-Za-z_]+'
+      scope: storage.modifier.annotation.gdscript
+    - match: '\b(func)\s+([A-Za-z_]\w*)'
+      captures:
+        1: keyword.declaration.gdscript
+        2: entity.name.function.gdscript
+    - match: '\bStateMachine\b'
+      scope: entity.name.role.machine.gdscript
+    - match: '\b[A-Z]\w*State\b'
+      scope: entity.name.role.state.gdscript
+    - match: '\b(Robot|EnumRobot)\b'
+      scope: entity.name.role.actor.gdscript
+    - match: '\b(true|false|null|self|PI)\b'
+      scope: constant.language.gdscript
+    - match: '\b(var|const|enum|signal|class_name|extends|static)\b'
+      scope: keyword.declaration.gdscript
+    - match: '\b(if|elif|else|for|while|match|return|pass|break|continue|await|and|or|not|in|is|as|super)\b'
+      scope: keyword.control.gdscript
+    - match: '\b\d+(\.\d+)?\b'
+      scope: constant.numeric.gdscript
+
+  string:
+    - meta_scope: string.quoted.gdscript
+    - match: '\\.'
+    - match: '"'
+      pop: true

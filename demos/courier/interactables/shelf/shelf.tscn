@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://interactables/interactable.tscn" id="1"]
+[ext_resource type="Script" path="res://interactables/shelf/shelf.gd" id="2"]
+[ext_resource type="Texture2D" path="res://interactables/shelf/shelf.png" id="3"]
+[ext_resource type="Texture2D" path="res://parcels/parcel.png" id="4"]
+[ext_resource type="Resource" path="res://parcels/types/standard.tres" id="5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(16, 16)
+
+[node name="Shelf" instance=ExtResource("1")]
+script = ExtResource("2")
+parcel_type = ExtResource("5")
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("3")
+
+[node name="ParcelSprite" type="Sprite2D" parent="." index="1"]
+unique_name_in_owner = true
+texture = ExtResource("4")
+
+[node name="ExpressMark" type="Label" parent="." index="2"]
+unique_name_in_owner = true
+offset_left = 1.0
+offset_top = -10.0
+offset_right = 9.0
+offset_bottom = 2.0
+theme_override_colors/font_color = Color(0.878, 0.314, 0.314, 1)
+text = "!"
+horizontal_alignment = 1
+
+[node name="Body" type="StaticBody2D" parent="."]
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Body"]
+shape = SubResource("RectangleShape2D_body")
+debug_color = Color(0, 0.6, 0.7, 0.08)

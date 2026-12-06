@@ -1,0 +1,5 @@
+after parcel = null: alive
+carried: standard parcel for bay A
+after carried = null: destroyed
+inside the block: alive
+after the block: destroyed
